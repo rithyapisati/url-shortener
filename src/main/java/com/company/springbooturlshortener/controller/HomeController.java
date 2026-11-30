@@ -14,11 +14,14 @@ public class HomeController {
 //        return "    {\n" +
 //                "        \"message\" : \"URL Shortener\"\n" +
 //                "    }";
+
+
     @GetMapping
     public String home(Model model) {
         model.addAttribute("title", "URL Shortener - Thymeleaf");
         return "index";
     }
+
 //    if we want to render json content
 
 }

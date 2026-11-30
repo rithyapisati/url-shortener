@@ -1,0 +1,13 @@
+/*
+ * Custom application styles.
+ * Bootstrap provides the base styling.
+ * We can add application-specific styles here.
+ */
+
+body {
+    background-color: #f8f9fa;
+}
+
+main {
+    min-height: 80vh;
+}
