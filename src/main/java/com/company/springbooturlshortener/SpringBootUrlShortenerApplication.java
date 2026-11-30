@@ -8,6 +8,7 @@ public class SpringBootUrlShortenerApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SpringBootUrlShortenerApplication.class, args);
+		System.out.println("hello");
 	}
 
 }
